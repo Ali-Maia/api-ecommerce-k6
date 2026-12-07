@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+test/k6/reports/*
+!test/k6/reports/.gitkeep
+!test/k6/reports/dashboard-*.html
